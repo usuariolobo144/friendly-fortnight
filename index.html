@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Instituto Patria</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* CARRUSEL DE FONDO */
+.carrusel{
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    overflow:hidden;
+
+    z-index:-1;
+}
+
+.slides{
+    display:flex;
+    width:600%;
+    height:100%;
+
+    animation:carrusel 30s infinite;
+}
+
+.slides img{
+    width:100%;
+    height:100vh;
+    object-fit:cover;
+}
+
+/* ANIMACIÓN */
+@keyframes carrusel{
+
+    0%{transform:translateX(0);}
+    15%{transform:translateX(0);}
+
+    20%{transform:translateX(-16.666%);}
+    35%{transform:translateX(-16.666%);}
+
+    40%{transform:translateX(-33.333%);}
+    55%{transform:translateX(-33.333%);}
+
+    60%{transform:translateX(-50%);}
+    75%{transform:translateX(-50%);}
+
+    80%{transform:translateX(-66.666%);}
+    95%{transform:translateX(-66.666%);}
+
+    100%{transform:translateX(-66.666%);}
+ }
+
+/* CAPA OSCURA */
+.capa{
+    background:rgba(0,0,0,0.4);
+    width:100%;
+    min-height:100vh;
+}
+
+/* ENCABEZADO */
+header{
+    background:rgba(0,0,0,0.5);
+    padding:20px;
+}
+
+/* LOGOS Y TITULO */
+.encabezado{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.encabezado img{
+    width:120px;
+}
+
+.encabezado h1{
+    color:#00cc66;
+    font-size:70px;
+    text-shadow: 5px 10px 20px;
+}
+
+/* MENÚ */
+.menu{
+    margin-top:20px;
+    text-align:center;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+
+    background:rgba(0,0,0,0.6);
+
+    padding:12px 25px;
+    margin:10px;
+
+    display:inline-block;
+
+    border-radius:10px;
+
+    transition:0.3s;
+}
+
+.menu a:hover{
+    background:#00cc66;
+    color:black;
+}
+
+/* FRASES */
+.info{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+
+    margin-top:120px;
+}
+
+.caja{
+    width:300px;
+
+    background:rgba(0,0,0,0.4);
+
+    color:white;
+
+    padding:20px;
+
+    text-align:center;
+
+    border-radius:15px;
+}
+
+/* TEXTO CENTRAL */
+.bienvenida{
+    text-align:center;
+    margin-top:120px;
+    color:#2E8B57
+    color:white;
+}
+
+.bienvenida h2{
+    font-size:60px;
+    color:#00cc66;
+    
+}
+
+/* PIE */
+footer{
+    text-align:center;
+    color:white;
+    margin-top:180px;
+    padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- CARRUSEL -->
+<div class="carrusel">
+
+    <div class="slides">
+
+        <img src="img\patria.jpeg">
+        <img src="img\muchos.jpg">
+        <img src="img\gris.jpg">
+        <img src="img\kiosko.jpg">
+        <img src="img\aula.jpg">
+        <img src="img\centro poeta.jpg">
+
+    </div>
+
+</div>
+
+<!-- CONTENIDO -->
+<div class="capa">
+
+<header>
+
+    <div class="encabezado">
+
+        <img src="E:\_\desarrollo web\proyecto\img\logo.ico">
+
+        <h1>INSTITUTO PATRIA</h1>
+
+        <img src="E:\_\desarrollo web\proyecto\img\logo.ico">
+
+
+    </div>
+
+    <!-- MENU -->
+    <nav class="menu">
+
+        <a href="E:\_\desarrollo web\proyecto\carreras\Carreras.html">Carreras</a>
+
+        <a href="Ciclo Basico.html">Ciclo Basico</a>
+        
+        <a href="Actividades.html">Actividades</a>
+
+       
+    </nav>
+
+</header>
+
+<!-- INFORMACIÓN -->
+<section class="info">
+
+    <div class="caja">
+        📚Educación de calidad, docentes capacitados y un ambiente lleno de oportunidades.📚
+    </div>
+
+    <div class="caja">
+        ✨Contamos con tres jornadas:
+           Matutina,Vespertina y Nocturna ✨
+    </div>
+
+    <div class="caja">
+        Descubre tu pasión.Desarrolla tus habilidades y preparate para superar tus límites.🥇
+    </div>
+
+</section>
+
+<!-- TEXTO CENTRAL -->
+<section class="bienvenida">
+
+    <h2>BIENVENIDOS</h2>
+
+    <p>Instituto Patria La Lima, Cortés</p>
+
+</section>
+
+<!-- PIE -->
+<footer>
+    © 2026 Instituto Patria - Todos los derechos reservados
+</footer>
+
+</div>
+
+</body>
+</html>

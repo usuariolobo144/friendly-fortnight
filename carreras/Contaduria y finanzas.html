@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contaduría y Finanzas</title>
+
+<style>
+
+/* FONDO VERDE CLARO */
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #dcfce7, #22c55e, #16a34a);
+    color:white;
+}
+
+/* CONTENEDOR */
+.contenedor{
+    width:90%;
+    margin:auto;
+    text-align:center;
+    padding:40px;
+}
+
+/* TITULO */
+h1{
+    font-size:55px;
+    margin-bottom:10px;
+    animation: aparecer 2s ease;
+}
+
+/* TEXTO */
+p{
+    font-size:20px;
+    max-width:850px;
+    margin:auto;
+    margin-bottom:40px;
+}
+
+/* GALERIA */
+.galeria{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+/* IMAGENES */
+.galeria img{
+    width:300px;
+    height:220px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+    transition:0.5s;
+}
+
+.galeria img:hover{
+    transform:scale(1.08);
+}
+
+/* BOTON SIGUIENTE */
+.siguiente{
+    display:inline-block;
+    margin-top:40px;
+    padding:15px 40px;
+    background: linear-gradient(45deg, #22c55e, #16a34a);
+    color:white;
+    text-decoration:none;
+    font-size:22px;
+    border-radius:50px;
+    transition:0.4s;
+    animation:mover 2s infinite alternate;
+}
+
+.siguiente:hover{
+    transform:scale(1.1);
+    background: linear-gradient(45deg, #ffffff, #86efac);
+    color:#14532d;
+}
+
+/* BOTON VOLVER */
+.volver{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 40px;
+    background: linear-gradient(45deg, #15803d, #166534);
+    color:white;
+    text-decoration:none;
+    font-size:22px;
+    border-radius:50px;
+    transition:0.4s;
+    animation:mover 2s infinite alternate;
+}
+
+.volver:hover{
+    transform:scale(1.1);
+    background: linear-gradient(45deg, #ffffff, #bbf7d0);
+    color:#14532d;
+}
+
+/* ANIMACIONES */
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes mover{
+    from{
+        transform:translateY(0px);
+    }
+    to{
+        transform:translateY(-10px);
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    h1{
+        font-size:35px;
+    }
+
+    p{
+        font-size:18px;
+    }
+
+    .galeria img{
+        width:90%;
+        height:200px;
+    }
+
+    .siguiente, .volver{
+        width:80%;
+        font-size:18px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <h1>💰 Contaduría y Finanzas 💰</h1>
+
+    <p>
+        En la carrera de Contaduría y Finanzas aprendemos a manejar registros contables,
+        administrar dinero, elaborar balances, controlar presupuestos y analizar la situación
+        económica de empresas. También desarrollamos habilidades en matemáticas financieras,
+        impuestos y toma de decisiones para el manejo eficiente de recursos 📊💵
+    </p>
+
+    <!-- IMAGENES -->
+    <div class="galeria">
+
+        <img src="E:\_\desarrollo web\proyecto\img\segundo lugar.jpg">
+        <img src="E:\_\desarrollo web\proyecto\img\charlas.jpeg">
+        <img src="E:\_\desarrollo web\proyecto\img\segundo lugar.jpg">
+
+    </div>
+
+    <!-- BOTONES -->
+    <a href="Humanidades.html" class="siguiente">Siguiente ➡</a>
+    <br>
+    <a href="Informatica.html" class="volver">⬅ Volver</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciclo Básico</title>
+
+<style>
+.contenedor-boton{
+    text-align:center;
+    margin:40px 0;
+}
+
+.btn-volver{
+    display:inline-block;
+    padding:15px 35px;
+    background: linear-gradient(135deg,#00c6ff,#0072ff);
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+    font-family:Arial;
+    font-weight:bold;
+    border-radius:50px;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.4);
+}
+
+.btn-volver:hover{
+    transform:scale(1.1);
+    background: linear-gradient(135deg,#ff416c,#ff4b2b);
+}
+</style>
+<style>
+
+/* FONDO GENERAL */
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+    color:white;
+}
+
+/* ENCABEZADO */
+.header{
+    text-align:center;
+    padding:60px 20px;
+    background: rgba(0,0,0,0.5);
+}
+
+.header h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.header p{
+    font-size:20px;
+}
+
+/* CONTENEDOR */
+.contenedor{
+    width:90%;
+    margin:auto;
+    padding:40px 0;
+}
+
+/* SECCIONES */
+.seccion{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:40px;
+    margin-bottom:70px;
+    flex-wrap:wrap;
+}
+
+/* TEXTO */
+.texto{
+    flex:1;
+    min-width:300px;
+}
+
+.texto h2{
+    font-size:35px;
+    color:#00d4ff;
+}
+
+.texto p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* IMÁGENES */
+.imagen{
+    flex:1;
+    min-width:300px;
+    text-align:center;
+}
+
+.imagen img{
+    width:100%;
+    max-width:500px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.5);
+    transition:0.4s;
+    object-fit:cover;
+}
+
+.imagen img:hover{
+    transform:scale(1.05);
+}
+
+/* BOTÓN */
+.boton{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 30px;
+    background:#00d4ff;
+    color:black;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.boton:hover{
+    background:white;
+    transform:scale(1.1);
+}
+
+/* PIE DE PÁGINA */
+.footer{
+    text-align:center;
+    background:black;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.seccion{
+    flex-direction:column;
+    text-align:center;
+}
+
+.header h1{
+    font-size:35px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<div class="header">
+    <h1>✨ Ciclo Básico ✨</h1>
+    <p>Formamos estudiantes para un futuro brillante</p>
+</div>
+
+<!-- CONTENIDO -->
+<div class="contenedor">
+
+    <!-- SECCIÓN 1 -->
+    <div class="seccion">
+
+        <div class="texto">
+            <h2>📚 Educación de Calidad</h2>
+
+            <p>
+                En ciclo básico los estudiantes desarrollan conocimientos,
+                habilidades y desarrollan diferentes talleres como: SALUD Y NUTRICIÓN,ELECTRICIDAD Y SOLDADURA.
+            </p>
+
+           </div>
+
+        <div class="imagen">
+            <img src="img\cocina.jpeg">
+        </div>
+
+    </div>
+
+    <!-- SECCIÓN 2 -->
+    <div class="seccion">
+
+        <div class="imagen">
+            <img src="img\electricidad.jpeg">
+        </div>
+
+        <div class="texto">
+            <h2>🏫 Ambiente Estudiantil</h2>
+
+            <p>
+                Contamos con espacios adecuados para el aprendizaje de sus hijos e hijas,
+                actividades recreativas y desarrollo integral de los alumnos.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- SECCIÓN 3 -->
+    <div class="seccion">
+
+        <div class="texto">
+            <h2>🌟 Actividades y Valores</h2>
+
+            <p>
+                Participan en deportes y muchas otras actividades
+                que ayudan a crecer tanto académica como socialmente.
+            </p>
+
+            
+        </div>
+
+        <div class="imagen">
+            <img src="img\soldadura.jpeg">
+        </div>
+
+    </div>
+
+</div>
+<!-- BOTÓN AL FINAL -->
+<center><a href="index.html" class="btn-volver">⬅ VOLVER</a></center>
+<style>
+
+
+<!-- PIE -->
+<div class="footer">
+    © 2026 Ciclo Básico | Todos los derechos reservados
+</div>
+
+</body>
+</html>
